@@ -1,0 +1,28 @@
+# Локальные секреты и конфигурация
+.env
+.env.*
+!.env.example
+service_api_data.txt
+
+# Реальные списки ящиков и критериев
+mailboxes_list.csv
+message-ids.csv
+
+# Журналы, отчёты и checkpoint-файлы
+*.log
+reports/
+mailbox_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальные сборки
+*.zip
+*.sha256
+
+# Операционная система
+.DS_Store
+Thumbs.db

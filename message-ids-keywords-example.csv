@@ -1,0 +1,5 @@
+message-id;keywords;keyword_scope;keyword_match;date;days_diff
+<message1@example.com>;;;;20.12.2026;1
+;счёт,оплата;subject;all;20.12.2026;1
+;договор,приложение;all;any;20.12.2026;2
+;billing@example.com;from;all;20.12.2026;1
